@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="projet" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/projet" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-std=c++14" />
+					<Add option="-g" />
+					<Add directory="C:/msys64/mingw64/include" />
+				</Compiler>
+				<Linker>
+					<Add library="stdc++" />
+					<Add library="gcc" />
+					<Add library="mingw32" />
+					<Add library="curl" />
+					<Add library="jsoncpp" />
+					<Add directory="C:/msys64/mingw64/lib" />
+				</Linker>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/projet" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+			<Add directory="C:/msys64/mingw64/include" />
+		</Compiler>
+		<Linker>
+			<Add library="curl" />
+			<Add library="jsoncpp" />
+			<Add directory="C:/msys64/mingw64/lib" />
+		</Linker>
+		<Unit filename="Bureau_administratif.cpp" />
+		<Unit filename="Bureau_administratif.hpp" />
+		<Unit filename="Capteur.cpp" />
+		<Unit filename="Capteur.hpp" />
+		<Unit filename="CapteurPresence.cpp" />
+		<Unit filename="CapteurPresence.hpp" />
+		<Unit filename="Capteur_Luminosite.cpp" />
+		<Unit filename="Capteur_Luminosite.hpp" />
+		<Unit filename="Capteur_Temperature.cpp" />
+		<Unit filename="Capteur_Temperature.hpp" />
+		<Unit filename="GestionnaireCampus.cpp" />
+		<Unit filename="GestionnaireCampus.hpp" />
+		<Unit filename="InterfaceUtilisateur.cpp" />
+		<Unit filename="InterfaceUtilisateur.hpp" />
+		<Unit filename="Labo_info.cpp" />
+		<Unit filename="Labo_info.hpp" />
+		<Unit filename="Salle.cpp" />
+		<Unit filename="Salle.hpp" />
+		<Unit filename="Salle_cours.cpp" />
+		<Unit filename="Salle_cours.hpp" />
+		<Unit filename="amphi.cpp" />
+		<Unit filename="amphi.hpp" />
+		<Unit filename="main.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

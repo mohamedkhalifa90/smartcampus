@@ -1,0 +1,114 @@
+==================================================
+        RAPPORT CAMPUS ISIMM - SMART CAMPUS
+==================================================
+Genere le : Wed Dec 03 11:23:34 2025
+==================================================
+
+ STATISTIQUES GLOBALES
+------------------------
+• Nombre total de salles : 6
+• Consommation totale : 134.30 kWh/jour
+• Cout quotidien : 20.14 DT
+• Cout annuel : 7352.93 DT
+• Salles gaspilleuses : 3/6
+• Salles sans surveillance : 0/6
+• Economie potentielle : 262.80 DT/an
+
+ DETAIL PAR SALLE
+-------------------
+Salle 101 - Amphi KANOUN
+  • Capacite : 200 personnes
+  • Superficie : 120.00 m²
+  • Consommation : 8.00 kWh/jour
+  • Cout estime : 1.20 DT/jour
+  • Gaspillage : OUI
+  • Capteurs actifs : OUI
+  • Capteurs installes : 2
+    - ID 100 : Actif → Donnee: 1.00
+    - ID 101 : Actif → Donnee: 27.00
+
+Salle 102 - Labo Programmation
+  • Capacite : 25 personnes
+  • Superficie : 60.00 m²
+  • Consommation : 55.20 kWh/jour
+  • Cout estime : 8.28 DT/jour
+  • Gaspillage : OUI
+  • Capteurs actifs : OUI
+  • Capteurs installes : 3
+    - ID 200 : Actif → Donnee: 1.00
+    - ID 201 : Actif → Donnee: 19.00
+    - ID 202 : Actif → Donnee: 724.00
+
+Salle 103 - A13 - TD Maths
+  • Capacite : 30 personnes
+  • Superficie : 45.00 m²
+  • Consommation : 3.30 kWh/jour
+  • Cout estime : 0.49 DT/jour
+  • Gaspillage : OUI
+  • Capteurs actifs : OUI
+  • Capteurs installes : 2
+    - ID 400 : Actif → Donnee: 1.00
+    - ID 401 : Actif → Donnee: 23.00
+
+Salle 104 - Bureau Scolarit�
+  • Capacite : 5 personnes
+  • Superficie : 25.00 m²
+  • Consommation : 7.00 kWh/jour
+  • Cout estime : 1.05 DT/jour
+  • Gaspillage : OUI
+  • Capteurs actifs : OUI
+  • Capteurs installes : 2
+    - ID 300 : Actif → Donnee: 1.00
+    - ID 301 : Actif → Donnee: 546.00
+
+Salle 105 - Amphi 1
+  • Capacite : 150 personnes
+  • Superficie : 100.00 m²
+  • Consommation : 8.00 kWh/jour
+  • Cout estime : 1.20 DT/jour
+  • Gaspillage : OUI
+  • Capteurs actifs : OUI
+  • Capteurs installes : 2
+    - ID 100 : Actif → Donnee: 1.00
+    - ID 101 : Actif → Donnee: 34.00
+
+Salle 106 - Labo R�seaux
+  • Capacite : 30 personnes
+  • Superficie : 70.00 m²
+  • Consommation : 52.80 kWh/jour
+  • Cout estime : 7.92 DT/jour
+  • Gaspillage : NON
+  • Capteurs actifs : OUI
+  • Capteurs installes : 3
+    - ID 200 : Actif → Donnee: 0.00
+    - ID 201 : Actif → Donnee: 26.00
+    - ID 202 : Actif → Donnee: 367.00
+
+ SALLES GASPILLEUSES - ANALYSE DETAILLEE
+-----------------------------------------
+1. Amphi KANOUN (ID: 101)
+   • Consommation : 8.00 kWh/jour
+   • Cout supplementaire : 0.36 DT/jour
+   • Probleme : Systeme sonorisation/eclairage sur-utilise
+
+2. Bureau Scolarit� (ID: 104)
+   • Consommation : 7.00 kWh/jour
+   • Cout supplementaire : 0.32 DT/jour
+   • Probleme : Eclairage/equipements allumes sans presence
+
+3. Amphi 1 (ID: 105)
+   • Consommation : 8.00 kWh/jour
+   • Cout supplementaire : 0.36 DT/jour
+   • Probleme : Systeme sonorisation/eclairage sur-utilise
+
+ RECOMMANDATIONS
+------------------
+1. Optimiser l'eclairage avec des detecteurs de presence
+2. Programmer l'extinction automatique des equipements
+3. Sensibiliser le personnel aux economies d'energie
+4. Maintenance réguliere des systèmes de climatisation
+5. Etude d'optimisation pour les salles les plus consommatrices
+
+==================================================
+           FIN DU RAPPORT - ISIMM CAMPUS
+==================================================
